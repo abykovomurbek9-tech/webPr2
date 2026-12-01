@@ -1,0 +1,127 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(#eceffd, #f7f7f7 300px) no-repeat #f7f7f7;
+}
+
+.page {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 48px 20px;
+}
+
+.title {
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: #25296e;
+}
+
+.square {
+  padding: 20px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(30, 30, 90, 0.08);
+}
+
+.text { margin-bottom: 10px; color: #8e8e98; }
+.page > .text { margin-top: 26px; }
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Флаг + код. Список открывается под ним */
+.pick { position: relative; }
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.countryball {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+}
+
+.countryname {
+  font-size: 18px;
+  font-weight: bold;
+  color: #25296e;
+}
+
+/* Выпадающий список. Сначала скрыт, JS его показывает */
+.list {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+  width: 170px;
+  max-height: 260px;
+  margin-top: 8px;
+  padding: 6px;
+  overflow-y: auto;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(30, 30, 90, 0.18);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.item:hover { background: #f1f2fb; }
+.item .countryball { width: 28px; height: 28px; }
+.item .countryname { font-size: 16px; }
+
+.grey {
+  width: 46%;
+  padding: 12px 14px;
+  background: #efefef;
+  border-radius: 8px;
+  text-align: right;
+}
+
+.thecountrynum {
+  width: 100%;
+  border: 0;
+  background: none;
+  font-family: inherit;
+  font-size: 18px;
+  text-align: right;
+}
+
+.swap {
+  width: 38px;
+  height: 38px;
+  margin: 18px auto;
+  border-radius: 50%;
+  background: #25296e;
+  color: #fff;
+  font-size: 20px;
+  text-align: center;
+  line-height: 38px;
+  cursor: pointer;
+}
+
+.rate { font-weight: bold; }
+
+@media (min-width: 768px) {
+  body { display: flex; align-items: center; }
+}
